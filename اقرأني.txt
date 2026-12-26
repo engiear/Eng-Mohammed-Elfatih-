@@ -1,0 +1,12 @@
+لفتح الموقع: فك الضغط ثم افتح index.html
+
+index.html  الصفحة الرئيسية
+menu.html   صور القهوة والمنيو
+about.html  عن الكافيه والمالك والتواصل
+css/style.css  التصميم والألوان
+js/menu.js     أصناف القهوة وأسعارها
+js/main.js     قائمة الهاتف والحركة
+images/        الشعار والرسومات
+
+لوضع صورة حقيقية: انسخها داخل images ثم غيّر اسمها في ملف الصفحة.
+مثال: src="images/cafe-front.svg" تصبح src="images/my-photo.jpg"

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>قائمة القهوة | كافيه الركن الهادي</title>
+  <link rel="icon" href="images/logo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- رأس الصفحة -->
+  <header class="header">
+    <a href="index.html" class="brand"><img src="images/logo.png" alt="شعار الكافيه"><span>كافيه الركن الهادي</span></a>
+    <button class="nav-toggle" aria-label="القائمة">☰</button>
+    <nav class="nav"><a href="index.html">الرئيسية</a><a href="menu.html" class="active">قائمة القهوة</a><a href="about.html">من نحن</a></nav>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <h1>قائمة القهوة</h1>
+      <p>اختر قهوتك، ثم اطلبها عبر واتساب</p>
+    </section>
+
+    <!-- صور القهوة -->
+    <section class="section">
+      <h2>من صور قهوتنا</h2>
+      <div class="grid four">
+      <figure class="card reveal"><img src="images/jebena.svg" alt="قهوة سودانية"><figcaption><h3>قهوة سودانية</h3><p>بالجبنة</p></figcaption></figure>
+      <figure class="card reveal"><img src="images/latte.svg" alt="لاتيه"><figcaption><h3>لاتيه</h3><p>ناعمة بالحليب</p></figcaption></figure>
+      <figure class="card reveal"><img src="images/cappuccino.svg" alt="كابتشينو"><figcaption><h3>كابتشينو</h3><p>رغوة غنية</p></figcaption></figure>
+      <figure class="card reveal"><img src="images/iced.svg" alt="قهوة مثلجة"><figcaption><h3>قهوة مثلجة</h3><p>منعشة</p></figcaption></figure>
+      <figure class="card reveal"><img src="images/espresso.svg" alt="إسبريسو"><figcaption><h3>إسبريسو</h3><p>مركزة وقوية</p></figcaption></figure>
+      <figure class="card reveal"><img src="images/mocha.svg" alt="موكا"><figcaption><h3>موكا</h3><p>بالشوكولاتة</p></figcaption></figure>
+      </div>
+    </section>
+
+    <!-- المنيو: الأسماء والأسعار في ملف js/menu.js -->
+    <section class="section">
+      <h2>المنيو والأسعار</h2>
+      <p class="note" id="price-note"></p>
+      <div class="filters">
+        <button class="filter active" data-type="all">الكل</button>
+        <button class="filter" data-type="hot">ساخنة</button>
+        <button class="filter" data-type="cold">باردة</button>
+      </div>
+      <ul class="menu" id="menu-list"></ul>
+    </section>
+  </main>
+
+  <!-- أسفل الصفحة -->
+  <footer class="footer">
+    <p>كافيه الركن الهادي — الجزيرة، قرية النوبة، الحي الجنوبي</p>
+    <p><a href="tel:0115194075" dir="ltr">0115194075</a> · <a href="mailto:elfatihmoh46@gmail.com">elfatihmoh46@gmail.com</a></p>
+    <p>© <span id="year">2026</span> جميع الحقوق محفوظة</p>
+  </footer>
+
+  <script src="js/menu.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
